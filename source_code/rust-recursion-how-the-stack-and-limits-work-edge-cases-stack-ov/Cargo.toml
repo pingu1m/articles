@@ -1,0 +1,7 @@
+[package]
+name = "rust-recursion-demystified"
+version = "0.1.0"
+edition = "2021"
+description = "Code examples for the article: Rust Recursion Demystified — Stack Mechanics, Limits, and When to Iterate Instead"
+
+[dependencies]
