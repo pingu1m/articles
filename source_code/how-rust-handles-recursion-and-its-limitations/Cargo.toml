@@ -1,0 +1,10 @@
+[package]
+name = "how-rust-handles-recursion"
+version = "0.1.0"
+edition = "2021"
+description = "Code examples for 'How Rust Handles Recursion and Its Limitations' — naive recursion, tail-call style, iterative conversion, trampolining, and stacker-based stack growth."
+
+[dependencies]
+num-bigint = "0.4"
+num-traits = "0.2"
+stacker = "0.1"

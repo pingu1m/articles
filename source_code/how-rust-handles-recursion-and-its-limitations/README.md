@@ -6,23 +6,24 @@ Companion code for the article **"How Rust Handles Recursion and Its Limitations
 
 | Module | What It Demonstrates |
 |---|---|
-| `src/factorial.rs` | Classic recursion vs. tail-recursive variant; shows Rust does **not** guarantee TCO |
-| `src/stack_overflow.rs` | Triggering and detecting stack overflow with `std::thread::Builder::stack_size` |
-| `src/tree_depth.rs` | Converting recursive binary-tree depth to an iterative explicit-stack version |
-| `src/trampoline.rs` | The trampoline pattern (`Bounce<T>` enum) for safe, stack-free recursion |
-| `src/main.rs` | Fibonacci benchmark comparing recursive, iterative, and trampoline approaches |
+| `src/naive_factorial.rs` | Classic recursion and stack-frame growth; stack overflow on extreme depth |
+| `src/tail_recursive_fib.rs` | Tail-recursive Fibonacci; LLVM *may* optimise but Rust gives no TCO guarantee |
+| `src/iterative_tree.rs` | Converting recursive BST traversal to an iterative explicit-stack loop |
+| `src/trampoline.rs` | Trampoline pattern (`Bounce<T>` enum) for stack-free recursion with `num-bigint` |
+| `src/stacker_sum.rs` | Using `stacker::maybe_grow` for automatic heap-backed stack growth |
 
 ## Running
 
 ```bash
-# Compile and run tests
-cargo test
-
-# Run the benchmark binary
-cargo run --release
+cargo test          # compile and run all 20 tests
+cargo check         # type-check only
 ```
+
+## Dependencies
+
+- `num-bigint` / `num-traits` — arbitrary-precision integers for the trampoline factorial
+- `stacker` — runtime stack-segment allocator
 
 ## Requirements
 
 - Rust 1.70+ (edition 2021)
-- No external crate dependencies
