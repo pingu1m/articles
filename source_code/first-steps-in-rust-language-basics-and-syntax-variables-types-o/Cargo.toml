@@ -1,0 +1,8 @@
+[package]
+name = "first-steps-in-rust"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "first-steps-in-rust"
+path = "src/main.rs"
