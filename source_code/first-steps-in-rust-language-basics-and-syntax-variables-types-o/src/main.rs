@@ -1,49 +1,30 @@
-mod basics;
+mod variables_and_types;
+mod functions_and_control_flow;
 mod ownership;
-mod parser;
-mod task;
-
-use task::{Priority, Task, TaskFilter, filter_tasks};
-use parser::parse_task;
-use ownership::add_task;
+mod borrowing;
+mod structs_and_methods;
+mod enums_and_matching;
+mod error_handling;
 
 fn main() {
-    println!("=== Variables & Types ===");
-    basics::variables_and_types();
+    println!("=== Variables, Mutability, and Primitive Types ===");
+    variables_and_types::run();
 
-    println!("\n=== FizzBuzz ===");
-    for n in 1..=20 {
-        print!("{} ", basics::fizzbuzz(n));
-    }
-    println!();
+    println!("\n=== Functions and Control Flow ===");
+    functions_and_control_flow::run();
 
-    println!("\n=== Ownership & Borrowing ===");
-    let mut task_log: Vec<String> = Vec::new();
-    add_task(&mut task_log, String::from("bootstrap project"));
-    add_task(&mut task_log, String::from("write tests"));
-    println!("Logged tasks: {:?}", task_log);
+    println!("\n=== Ownership ===");
+    ownership::run();
 
-    println!("\n=== Structs & Enums ===");
-    let mut tasks = vec![
-        Task::new("Buy groceries", Priority::Low),
-        Task::new("Fix critical bug", Priority::High),
-        Task::new("Update README", Priority::Medium),
-    ];
-    tasks[1].complete();
+    println!("\n=== Borrowing and References ===");
+    borrowing::run();
 
-    for t in &tasks {
-        println!("{}", t.summary());
-    }
+    println!("\n=== Structs and Methods ===");
+    structs_and_methods::run();
 
-    let high_priority = filter_tasks(&tasks, &TaskFilter::ByPriority(Priority::High));
-    println!("\nHigh-priority tasks: {}", high_priority.len());
+    println!("\n=== Enums and Pattern Matching ===");
+    enums_and_matching::run();
 
-    println!("\n=== Parsing with Result ===");
-    let inputs = ["Write article,medium", "Deploy to prod,high", "bad input", "Task,urgent"];
-    for input in &inputs {
-        match parse_task(input) {
-            Ok(task) => println!("Parsed: {}", task.summary()),
-            Err(e) => println!("Error parsing '{input}': {e}"),
-        }
-    }
+    println!("\n=== Error Handling ===");
+    error_handling::run();
 }
