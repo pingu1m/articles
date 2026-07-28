@@ -1,0 +1,15 @@
+[project]
+name = "hello-world-in-python-print-a-greeting-define-a-simple-f-2-examples"
+version = "0.0.0"
+description = "Code examples for the article."
+requires-python = ">=3.10"
+dependencies = ["hello_world"]
+
+[tool.uv.workspace]
+members = ["examples/*"]
+
+[tool.uv.sources]
+hello_world = { workspace = true }
+
+[dependency-groups]
+dev = ["pytest"]

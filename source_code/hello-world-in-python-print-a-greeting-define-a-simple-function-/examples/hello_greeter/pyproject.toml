@@ -1,0 +1,15 @@
+[project]
+name = "hello_greeter"
+version = "0.1.0"
+description = "Demonstrates a greeting function with a default parameter and an if-__name__-main guard"
+requires-python = ">=3.10"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/hello_greeter"]
+
+[dependency-groups]
+dev = ["pytest>=8.0"]

@@ -1,0 +1,8 @@
+[project]
+name = "hello-world-in-python-print-a-greeting-define-a-simple-function--examples"
+version = "0.0.0"
+description = "Code examples for the article."
+requires-python = ">=3.10"
+
+[tool.uv.workspace]
+members = ["examples/*"]

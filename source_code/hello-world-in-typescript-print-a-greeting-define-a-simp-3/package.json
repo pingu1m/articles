@@ -1,0 +1,8 @@
+{
+  "name": "hello-world-in-typescript-print-a-greeting-define-a-simp-3-examples",
+  "private": true,
+  "version": "0.0.0",
+  "workspaces": [
+    "examples/*"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "greet_function",
+  "version": "1.0.0",
+  "description": "Demonstrates defining and exporting a pure greeting function with ES module syntax",
+  "type": "module",
+  "main": "src/greet_function.js",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vitest": "^1.6.0"
+  }
+}

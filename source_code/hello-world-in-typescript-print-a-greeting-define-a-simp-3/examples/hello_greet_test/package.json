@@ -1,0 +1,15 @@
+{
+  "name": "hello_greet_test",
+  "version": "1.0.0",
+  "description": "Demonstrates unit testing a TypeScript function with Vitest describe/it/expect",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit -p .",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "vitest": "^1.6.0",
+    "@types/node": "^20.12.12"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "hello_world",
+  "version": "1.0.0",
+  "description": "Demonstrates defining a greeting function, printing output, and unit testing with Vitest",
+  "type": "module",
+  "main": "src/hello_world.js",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vitest": "^2.0.0"
+  }
+}

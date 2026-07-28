@@ -1,0 +1,15 @@
+[package]
+name = "project_setup"
+version = "0.1.0"
+edition = "2021"
+
+# -------------------------------------------------------
+# Key dependencies for a Rust CLI todo app with SQLite:
+#   - rusqlite: safe, ergonomic bindings to SQLite
+#   - clap:     derive-based argument parsing
+# The `bundled` feature compiles SQLite from source so
+# there is no system-library dependency.
+# -------------------------------------------------------
+[dependencies]
+rusqlite = { version = "0.31", features = ["bundled"] }
+clap     = { version = "4",    features = ["derive"] }

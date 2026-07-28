@@ -1,0 +1,8 @@
+{
+  "name": "hello-world-in-typescript-print-a-greeting-define-a-simple-funct-examples",
+  "private": true,
+  "version": "0.0.0",
+  "workspaces": [
+    "examples/*"
+  ]
+}

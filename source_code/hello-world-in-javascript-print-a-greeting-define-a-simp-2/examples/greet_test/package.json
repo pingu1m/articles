@@ -1,0 +1,13 @@
+{
+  "name": "greet_test",
+  "version": "1.0.0",
+  "description": "Demonstrates writing and running a Vitest unit test for a simple function",
+  "type": "module",
+  "main": "src/greet.js",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vitest": "^1.6.0"
+  }
+}

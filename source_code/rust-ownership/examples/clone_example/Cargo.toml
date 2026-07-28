@@ -1,0 +1,7 @@
+[package]
+name = "clone_example"
+version = "0.1.0"
+edition = "2021"
+
+# No external dependencies — everything uses the standard library.
+[dependencies]

@@ -1,0 +1,5 @@
+[package]
+name = "rust-hello-world"
+version = "0.1.0"
+edition = "2021"
+description = "Code examples for 'Your First Rust Program: A Backend Engineer's Hello World'"

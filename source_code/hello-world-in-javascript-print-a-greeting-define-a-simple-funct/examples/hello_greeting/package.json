@@ -1,0 +1,13 @@
+{
+  "name": "hello_greeting",
+  "version": "1.0.0",
+  "description": "Demonstrates defining a greet function that returns a greeting string",
+  "type": "module",
+  "main": "src/hello_greeting.js",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vitest": "^1.0.0"
+  }
+}

@@ -1,0 +1,16 @@
+[project]
+name = "hello-greeting"
+version = "0.1.0"
+description = "Demonstrates defining a greeting function, running it as a script, and testing with pytest."
+requires-python = ">=3.10"
+dependencies = ["pytest>=8.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/hello_greeting"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

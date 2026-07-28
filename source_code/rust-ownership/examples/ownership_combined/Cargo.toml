@@ -1,0 +1,7 @@
+[package]
+name = "ownership_combined"
+version = "0.1.0"
+edition = "2021"
+
+# No external dependencies — standard library only.
+[dependencies]

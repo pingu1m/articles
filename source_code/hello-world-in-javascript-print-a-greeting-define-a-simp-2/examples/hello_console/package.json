@@ -1,0 +1,12 @@
+{
+  "name": "hello_console",
+  "version": "1.0.0",
+  "description": "Demonstrates using console.log to print a static greeting",
+  "main": "src/hello_console.js",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vitest": "^1.6.0"
+  }
+}

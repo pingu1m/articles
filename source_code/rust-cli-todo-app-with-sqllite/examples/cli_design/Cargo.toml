@@ -1,0 +1,11 @@
+[package]
+name = "cli_design"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+
+# rusqlite is not needed for this example, but bundled
+# here so the pattern is consistent with the full app.
+rusqlite = { version = "0.31", features = ["bundled"] }

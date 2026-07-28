@@ -1,0 +1,14 @@
+{
+  "name": "hello_greet",
+  "version": "1.0.0",
+  "description": "Typed greeting function example in TypeScript",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsc --noEmit -p .",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "vitest": "^1.6.0"
+  }
+}
